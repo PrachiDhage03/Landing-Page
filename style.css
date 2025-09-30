@@ -1,0 +1,52 @@
+@font-face {
+  font-family: "Anton";
+  src: url(Anton/Anton-Regular.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+div {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+div img {
+  height: 100vh;
+  width: 100vw;
+  object-fit: cover;
+  position: relative;
+}
+
+h1 {
+  position: absolute;
+  top: 10%;
+  left: 40%;
+  color: white;
+  font-family: "Anton";
+  font-size: 3rem;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+button {
+  position: absolute;
+  top: 25%;
+  left: 55%;
+
+  padding: 10px 20px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  background-color: transparent;
+  color: #2a333d;
+  border: 2px solid #e9e5e0;
+  border-radius: 5px;
+  background-color: #eebb75;
+}
